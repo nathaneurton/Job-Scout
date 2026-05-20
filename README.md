@@ -19,3 +19,4 @@ A multi-node AI pipeline that automatically pulls job listings, scores them agai
 ## Why I Built It
 
 Manually reviewing job listings is inefficient and inconsistent. This pipeline automates the filtering process using AI scoring — a practical example of how LLMs can replace repetitive human judgment calls inside a real workflow.
+<img width="873" height="314" alt="image" src="https://github.com/user-attachments/assets/cec119d8-ce23-4e0e-802b-ad00e41755fb" />
